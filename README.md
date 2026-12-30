@@ -4,4 +4,4 @@ Yayın: `npm run build`, `dist/` klasörünü herhangi bir statik sunucuya yükl
 
 Tost: ekmek → kaşar (→ sucuk) → tost makinesi → 6-11 sn → çıkar → kesme tahtası → müşteriye ver → kasa.
 
-Döner/çiğköfte: lavaş → iç → yeşillik → kesme tahtasında sar. B: fiyat ve yükseltme. Henüz yok: kahve, ayrı raf stoğu, fire, depo, ayrıntılı karakter ve animasyonlar, ortam sesleri.
+Döner/çiğköfte: lavaş → iç → yeşillik → kesme tahtasında sar. B: fiyat ve yükseltme. Yeni: kahve, depo rafı (koli → depo → dükkân), gün sonu fire, ortam sesleri. Henüz yok: dışarıdan alınmış gerçekçi modeller, kapılı ayrı depo odası, son kullanma tarihi takibi, masa ve sandalyeler.
